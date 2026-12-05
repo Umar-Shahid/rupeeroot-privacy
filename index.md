@@ -3,7 +3,7 @@
 **App:** RupeeRoot
 **Developer:** Muhammad Umar Shahid
 **Contact:** connect2umarshahid@gmail.com
-**Effective date:** [fill in the publish date]
+**Effective date:** 5 December 2026
 
 ## Summary
 
@@ -49,7 +49,7 @@ content in the recent-apps list.
 
 ## Children
 
-The app is not directed at children under 13 and collects no data from anyone.
+The app is not directed at children and collects no data from anyone.
 
 ## Deleting your data
 
