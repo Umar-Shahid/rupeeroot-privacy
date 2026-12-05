@@ -58,10 +58,25 @@ transactions inside the app, or clear the app's storage in Android settings.
 If you forget your PIN, clearing the app's storage is the only way back in, and
 it erases your records, so keep a backup file.
 
+## Future versions and paid features
+
+Version 1.0 has no advertising, no purchases and no tracking, and it collects
+no data. In the future the app may offer paid features or advertising. Before
+any such change is released, this policy and the Data safety section of the
+Google Play listing will be updated to describe exactly what is collected, why,
+and who receives it. Your financial records will stay on your device unless you
+choose to export them.
+
 ## Changes
 
 If this policy changes, the new version will be published at the same address with
 a new effective date.
+
+## Developer
+
+RupeeRoot is published by Muhammad Umar Shahid, an individual developer who
+acts as a trader for the purposes of consumer law, because the app may earn
+money in the future. Contact details are also shown on the Google Play listing.
 
 ## Contact
 
